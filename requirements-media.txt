@@ -1,0 +1,6 @@
+# Only needed if running the optional Hindi video generator (generate_hindi_reels.py).
+# The core Instagram Graph API publisher (ig_client.py, content_engine.py, run.py)
+# uses 100% Python standard library with ZERO external dependencies.
+edge-tts>=7.0.0
+numpy>=1.26.0
+Pillow>=10.0.0

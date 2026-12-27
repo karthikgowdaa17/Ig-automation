@@ -1,0 +1,89 @@
+{
+  "account_label": "mentalistt.___",
+  "niche": "Psychology, Mind Tricks, Viral Facts & Smart Life Tips",
+  "language": "hindi",
+  "voiceover": {
+    "required": true,
+    "language": "hi-IN",
+    "provider": "edge-tts",
+    "default_voice": "hi-IN-MadhurNeural",
+    "alt_voice": "hi-IN-SwaraNeural",
+    "rate": "+5%",
+    "venv_python": "/Users/kd/.gemini/antigravity/scratch/youtube-videos/.venv/bin/python"
+  },
+  "posts_per_day": 5,
+  "schedule_ist": [
+    "09:00",
+    "12:00",
+    "15:00",
+    "18:00",
+    "21:00"
+  ],
+  "graph_api_version": "v27.0",
+  "max_hashtags": 15,
+  "default_hashtags": [
+    "#HindiMotivation",
+    "#HinglishContent",
+    "#DailyFactsHindi",
+    "#IndiaReels",
+    "#HindiQuotes",
+    "#Zindagi",
+    "#SuccessHindi",
+    "#ExploreIndia",
+    "#ViralReelsIndia",
+    "#HindiKnowledge"
+  ],
+  "comment_rules": {
+    "auto_reply_enabled": true,
+    "max_replies_per_run": 15,
+    "skip_keywords": [
+      "http://",
+      "https://",
+      "www.",
+      "t.me/",
+      "bit.ly",
+      "dm for promo",
+      "follow back",
+      "f4f",
+      "crypto",
+      "forex",
+      "earn money fast",
+      "whatsapp",
+      "lottery",
+      "casino",
+      "betting",
+      "onlyfans"
+    ],
+    "keyword_replies": [
+      {
+        "match": ["link", "links", "kaha milega", "where"],
+        "reply": "Bhai, bio mein details check kar lo ya next Reel ka wait karo — hum jaldi full guide share karenge! 🙌"
+      },
+      {
+        "match": ["part 2", "next", "agla", "more"],
+        "reply": "Bilkul! Part 2 bahut jaldi aa raha hai — follow karke rakho taaki miss na ho! 🔥"
+      },
+      {
+        "match": ["nice", "awesome", "amazing", "super", "best", "mast", "badiya", "zabardast", "shandar", "kadak"],
+        "reply": "Bahut shukriya! Aise hi aur kaam ke Hindi Reels ke liye jude raho 🙏🔥"
+      },
+      {
+        "match": ["true", "sahi", "right", "relatable", "agree", "100%"],
+        "reply": "Bilkul sahi kaha! Apne doston ke saath bhi share karna jo isse relate kar sakein 🙌"
+      },
+      {
+        "match": ["help", "kaise", "how", "tips", "suggest"],
+        "reply": "Zaroor! Apna exact sawaal likh do, hum uspar next video/Story banane ki koshish karenge 😊"
+      }
+    ],
+    "fallback_reply": "Thank you comment karne ke liye! ❤️ Aapka feedback bahut valuable hai — aise hi jude raho!"
+  },
+  "paths": {
+    "queue_file": "queue/posts.json",
+    "history_file": "state/history.jsonl",
+    "replied_comments_file": "state/replied_comments.json",
+    "reels_dir": "media/reels",
+    "stories_dir": "media/stories",
+    "published_dir": "media/published"
+  }
+}

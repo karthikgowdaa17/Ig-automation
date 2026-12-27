@@ -1,0 +1,41 @@
+name: CI — Unit Tests & Security Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Syntax check all Python files
+        run: python3 -m py_compile ig_client.py content_engine.py run.py video_builder.py generate_hindi_reels.py tests/test_smoke.py
+
+      - name: Run offline unit tests
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Verify no .env or leaked tokens exist in tracked files
+        run: |
+          set -euo pipefail
+          if git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v '\.env\.example$'; then
+            echo "ERROR: .env file is tracked in git!"
+            exit 1
+          fi
+          if git grep -nE 'EAA[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{20,}|gho_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[0-9A-Z]{16}|BEGIN (RSA |EC |OPENSSH )?PRIVATE KEY' -- ':!.github/workflows/ci.yml'; then
+            echo "ERROR: Potential secret detected in tracked files!"
+            exit 1
+          fi
+          echo "Security scan passed: 0 secrets or .env files tracked."

@@ -1,0 +1,36 @@
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.secret
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local media & build artifacts (hosted on GitHub Releases CDN instead)
+media/art/*
+media/build/*
+media/reels/*
+media/stories/*
+media/published/*
+!media/reels/.gitkeep
+!media/stories/.gitkeep
+!media/published/.gitkeep
+*.mp4
+*.mov
+*.m4v
+*.mp3
+*.wav
+*.m4a
+*.jpg
+*.jpeg
+*.png
+*.log
+
+# OS
+.DS_Store

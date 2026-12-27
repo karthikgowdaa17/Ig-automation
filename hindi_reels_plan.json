@@ -1,0 +1,109 @@
+{
+  "reels": [
+    {
+      "id": "hi_reel_01_spotlight",
+      "scheduled_slot_ist": "now",
+      "voice": "hi-IN-MadhurNeural",
+      "voice_rate": "+8%",
+      "music_key_hz": 110.0,
+      "theme": {
+        "bg": "#0B1020",
+        "accent": "#FFB703",
+        "accent2": "#4CC9F0"
+      },
+      "top_kicker": "PSYCHOLOGY SECRET #1",
+      "top_headline": "KYA SAB TUMHE DEKH RAHE HAIN?",
+      "cover_line1": "SPOTLIGHT",
+      "cover_line2": "EFFECT",
+      "cover_badge": "CONFIDENCE HACK • HINDI",
+      "image_file": "art_01_spotlight.png",
+      "caption": "Kya aapko lagta hai ki room mein ghuste hi sab log sirf aapko hi notice kar rahe hain? 😳🔦\n\nIse kehte hain **Spotlight Effect**! Cornell University ki study mein logon ne ek ajeeb T-shirt pehen kar class join ki — unhe laga 50% log notice karenge, par sach mein sirf 23% logon ne dhyan diya!\n\nSach ye hai: har insaan apni hi life ka hero banne mein busy hai. Ye baat yaad rakh lo aur kal se bina dare confidence ke saath jeena shuru karo! 🔥\n\nComment mein \"READY\" likho agar ye truth aankhein kholne wala laga! 👇",
+      "hashtags": "#PsychologyHindi,#SpotlightEffect,#ConfidenceTipsHindi,#MindTricksHindi,#HindiFacts,#MentalismHindi,#SelfGrowthHindi,#IndiaReels,#ViralReelsIndia,#ExploreIndia",
+      "story_text": "Nayi Hindi Psychology Reel live hai! Kya aapko bhi lagta hai sab aapko notice karte hain? Poll / Reply karke batao!"
+    },
+    {
+      "id": "hi_reel_02_feet_truth",
+      "scheduled_slot_ist": "09:00",
+      "voice": "hi-IN-MadhurNeural",
+      "voice_rate": "+8%",
+      "music_key_hz": 98.0,
+      "theme": {
+        "bg": "#0A0F14",
+        "accent": "#F4A261",
+        "accent2": "#2EC4B6"
+      },
+      "top_kicker": "BODY LANGUAGE HACK #2",
+      "top_headline": "PAIRON SE SACH PAKDO!",
+      "cover_line1": "READ ANY",
+      "cover_line2": "MIND",
+      "cover_badge": "FEET PSYCHOLOGY • HINDI",
+      "image_file": "art_02_feet.png",
+      "caption": "Chehra jhooth bol sakta hai, par kisi ke **pair (feet)** kabhi jhooth nahi bolte! 🕵️‍♂️👟\n\nFBI body language experts sabse pehle chehra nahi, pair dekhte hain:\n• Dono pair aapki taraf = full interest aur comfort\n• Pair doorwaze (exit) ki taraf = wo baat khatam karke jaana chahta hai!\n\nSave karo ye dark psychology trick aur agli baar baat karte waqt chupchaap notice karna! 🔥\n\nAapne kabhi ye notice kiya hai? Comment mein YES likho! 👇",
+      "hashtags": "#BodyLanguageHindi,#DarkPsychologyHindi,#MindReadingHindi,#MentalismHindi,#PsychologyHindi,#MindTricksHindi,#HindiFacts,#IndiaReels,#ViralReelsIndia,#ExploreIndia",
+      "story_text": "Subah ka Body Language secret! Chehra nahi, pair dekho — next Reel saved?"
+    },
+    {
+      "id": "hi_reel_03_zeigarnik",
+      "scheduled_slot_ist": "12:30",
+      "voice": "hi-IN-SwaraNeural",
+      "voice_rate": "+6%",
+      "music_key_hz": 123.47,
+      "theme": {
+        "bg": "#0D1326",
+        "accent": "#FF6B6B",
+        "accent2": "#4ECDC4"
+      },
+      "top_kicker": "BRAIN GLITCH #3",
+      "top_headline": "ADHOORI BAAT KYUN YAAD REHTI HAI?",
+      "cover_line1": "UNFINISHED",
+      "cover_line2": "LOOP",
+      "cover_badge": "ZEIGARNIK EFFECT • HINDI",
+      "image_file": "art_03_zeigarnik.png",
+      "caption": "Ex ho, web series ka cliffhanger ho, ya adhoora kaam — dimag use kabhi bhoolne kyun nahi deta? 🧠🧩\n\nIse kehte hain **Zeigarnik Effect**! Hamara dimag poori cheezon ko archive kar deta hai, par **adhoori cheezon** ko baar-baar loop mein chalata hai.\n\nPro tip:\n• Overthinking rokni ho → next step paper pe likh do\n• Padhai mein focus chahiye → 5 minute shuru karke beech mein break lo\n\nSave karo aur us dost ko tag karo jo hamesha cliffhanger pe atak jaata hai! 👇",
+      "hashtags": "#ZeigarnikEffect,#BrainFactsHindi,#PsychologyHindi,#StudyTipsHindi,#MindTricksHindi,#MentalismHindi,#HindiFacts,#IndiaReels,#ViralReelsIndia,#ExploreIndia",
+      "story_text": "Dopahar ka brain glitch! Adhoori kahani aur adhoora kaam kyun dimag mein ghoomta rehta hai? Dekho nayi Reel!"
+    },
+    {
+      "id": "hi_reel_04_mirroring",
+      "scheduled_slot_ist": "18:30",
+      "voice": "hi-IN-MadhurNeural",
+      "voice_rate": "+7%",
+      "music_key_hz": 103.83,
+      "theme": {
+        "bg": "#091815",
+        "accent": "#2EC4B6",
+        "accent2": "#FFD166"
+      },
+      "top_kicker": "PERSUASION TRICK #4",
+      "top_headline": "30 SECOND MEIN BHAROSA JEETO",
+      "cover_line1": "INSTANT",
+      "cover_line2": "TRUST",
+      "cover_badge": "MIRRORING TRICK • HINDI",
+      "image_file": "art_04_mirroring.png",
+      "caption": "Interviews, meetings ya pehli mulaqat — agar log turant aapse comfortable ho jayein toh kaisa lagega? 🤝✨\n\nUse karo **Chameleon / Mirroring Trick**:\n• Samne wale ki baat sunte waqt 2–3 second baad halka sa unka posture ya tone match karo\n• Copy-cat mat bano — subtle rakho!\n\nDimaag subconsciously sochta hai: \"Ye insaan bilkul mere jaisa hai\" — aur trust turant badh jaata hai!\n\nSave karo ye communication superpower aur try karke result batana! 👇",
+      "hashtags": "#CommunicationSkillsHindi,#MirroringTrick,#PersuasionHindi,#DarkPsychologyHindi,#PsychologyHindi,#MentalismHindi,#MindTricksHindi,#IndiaReels,#ViralReelsIndia,#ExploreIndia",
+      "story_text": "Shaam ki Psychology trick: 30 second mein trust kaise banayein? Interview se pehle zaroor dekhna!"
+    },
+    {
+      "id": "hi_reel_05_overthinking",
+      "scheduled_slot_ist": "21:00",
+      "voice": "hi-IN-SwaraNeural",
+      "voice_rate": "+4%",
+      "music_key_hz": 92.5,
+      "theme": {
+        "bg": "#110B22",
+        "accent": "#C77DFF",
+        "accent2": "#FFD166"
+      },
+      "top_kicker": "NIGHT RESET #5",
+      "top_headline": "3 AM OVERTHINKING STOP TRICK",
+      "cover_line1": "CALM YOUR",
+      "cover_line2": "MIND",
+      "cover_badge": "5-4-3-2-1 RESET • HINDI",
+      "image_file": "art_05_overthinking.png",
+      "caption": "Raat ko jaise hi light band hoti hai, dimag purani galtiyan aur future ke darr yaad dilane lagta hai? 🌙🧠\n\nAgli baar turant **5-4-3-2-1 Brain Reset** try karo:\n5️⃣ cheezein jo dikh rahi hain\n4️⃣ cheezein jo chhoo sakte ho\n3️⃣ aawaazein jo sunai de rahi hain\n2️⃣ khushbu jo mehsoos ho rahi hai\n1️⃣ gehri lambi saans\n\nYe trick dimag ko 'future worry' se kheench kar 'present moment' mein le aati hai.\n\nIs Reel ko save karo aur raat ko us dost ko bhejo jo late tak overthink karta hai! ❤️👇",
+      "hashtags": "#OverthinkingHindi,#MentalHealthHindi,#SleepTipsHindi,#MindReset,#PsychologyHindi,#HindiMotivation,#MentalismHindi,#IndiaReels,#ViralReelsIndia,#ExploreIndia",
+      "story_text": "Good night reset! Agar raat ko neend na aaye aur overthinking ho toh ye 5-4-3-2-1 trick zaroor try karna!"
+    }
+  ]
+}

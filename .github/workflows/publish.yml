@@ -1,0 +1,89 @@
+name: Instagram Cloud Publisher (24/7)
+
+on:
+  schedule:
+    # Peak Indian engagement hours (Asia/Kolkata = UTC+05:30, no DST)
+    - cron: "30 3 * * *"   # 09:00 AM IST
+    - cron: "30 6 * * *"   # 12:00 PM IST
+    - cron: "30 9 * * *"   # 03:00 PM IST
+    - cron: "30 12 * * *"  # 06:00 PM IST
+    - cron: "30 15 * * *"  # 09:00 PM IST
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "What to run"
+        required: true
+        default: "publish_and_reply"
+        type: choice
+        options:
+          - publish_and_reply
+          - status_only
+          - verify_only
+          - dry_run_publish
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-publisher
+  cancel-in-progress: false
+
+jobs:
+  run-publisher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      PUBLIC_MEDIA_BASE_URL: ${{ secrets.PUBLIC_MEDIA_BASE_URL }}
+      TZ: Asia/Kolkata
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verify unit tests pass before touching Instagram
+        run: python3 -m unittest discover -s tests -q
+
+      - name: Check local status
+        run: python3 run.py status
+
+      - name: Verify live Instagram account connection
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'verify_only' || inputs.action == 'publish_and_reply' }}
+        run: python3 run.py verify
+
+      - name: Dry-run next Reel preview
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.action == 'dry_run_publish' }}
+        run: python3 run.py publish-next --dry-run
+
+      - name: Publish next queued Reel/Story
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+        run: python3 run.py publish-next
+
+      - name: Auto-reply to safe unreplied Hindi comments
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+        run: python3 run.py auto-reply --limit 5
+
+      - name: Print daily report
+        if: always()
+        run: python3 run.py daily-report
+
+      - name: Persist updated queue and reply state
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add queue/posts.json state/history.jsonl state/replied_comments.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(state): update queue and reply logs [skip ci]"
+            git push
+          else
+            echo "No state changes to commit."
+          fi
