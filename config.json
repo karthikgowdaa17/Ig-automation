@@ -9,7 +9,7 @@
     "default_voice": "hi-IN-MadhurNeural",
     "alt_voice": "hi-IN-SwaraNeural",
     "rate": "+5%",
-    "venv_python": "/Users/kd/.gemini/antigravity/scratch/youtube-videos/.venv/bin/python"
+    "venv_python": "python3"
   },
   "posts_per_day": 5,
   "schedule_ist": [
