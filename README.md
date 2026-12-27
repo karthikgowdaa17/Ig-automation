@@ -1,4 +1,4 @@
-# Hindi Instagram Reels Automation (24/7 Cloud via GitHub Actions)
+# Instagram Reels Automation (24/7 Cloud via GitHub Actions)
 
 A **\$0/month** end-to-end Instagram Reels publishing and Hindi comment-reply automation pipeline powered by the **official Meta Instagram Graph API (`v27.0`)** and **GitHub Actions** — no Zapier, no paid SaaS schedulers, no laptop required to stay awake.
 
