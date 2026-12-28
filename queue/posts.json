@@ -68,7 +68,7 @@
   {
     "id": "hi_reel_03_zeigarnik",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "scheduled_slot_ist": "12:30",
     "caption": "Ex ho, web series ka cliffhanger ho, ya adhoora kaam — dimag use kabhi bhoolne kyun nahi deta? 🧠🧩\n\nIse kehte hain Zeigarnik Effect! Hamara dimag poori cheezon ko archive kar deta hai, par adhoori cheezon ko baar-baar loop mein chalata hai.\n\nPro tip:\n• Overthinking rokni ho → next step paper pe likh do\n• Padhai mein focus chahiye → 5 minute shuru karke beech mein break lo\n\nSave karo aur us dost ko tag karo jo hamesha cliffhanger pe atak jaata hai! 👇",
     "hashtags": [
@@ -94,8 +94,8 @@
     "media_file": "",
     "cover_url": "https://github.com/karthikgowdaa17/ig-media-cdn/releases/download/v2-hindi/hi_reel_03_zeigarnik_cover.png",
     "created_at": "2026-12-27T05:41:01+05:30",
-    "published_at": "",
-    "ig_media_id": "",
+    "published_at": "2026-12-28T10:31:25+05:30",
+    "ig_media_id": "18085701356393403",
     "error": ""
   },
   {
