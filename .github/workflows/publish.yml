@@ -3,11 +3,12 @@ name: Instagram Cloud Publisher (24/7)
 on:
   schedule:
     # Peak Indian engagement hours (Asia/Kolkata = UTC+05:30, no DST)
-    - cron: "30 3 * * *"   # 09:00 AM IST
-    - cron: "30 6 * * *"   # 12:00 PM IST
-    - cron: "30 9 * * *"   # 03:00 PM IST
-    - cron: "30 12 * * *"  # 06:00 PM IST
-    - cron: "30 15 * * *"  # 09:00 PM IST
+    # Odd minutes avoid GitHub Actions' congested :00/:30 global cron spikes
+    - cron: "23 3 * * *"   # 08:53 AM IST
+    - cron: "27 6 * * *"   # 11:57 AM IST
+    - cron: "37 9 * * *"   # 03:07 PM IST
+    - cron: "19 12 * * *"  # 05:49 PM IST
+    - cron: "41 15 * * *"  # 09:11 PM IST
   workflow_dispatch:
     inputs:
       action:
