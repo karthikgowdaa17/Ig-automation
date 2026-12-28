@@ -20,18 +20,13 @@
     "21:00"
   ],
   "graph_api_version": "v27.0",
-  "max_hashtags": 15,
+  "max_hashtags": 5,
   "default_hashtags": [
-    "#HindiMotivation",
-    "#HinglishContent",
-    "#DailyFactsHindi",
+    "#HindiReels",
     "#IndiaReels",
-    "#HindiQuotes",
-    "#Zindagi",
-    "#SuccessHindi",
-    "#ExploreIndia",
-    "#ViralReelsIndia",
-    "#HindiKnowledge"
+    "#PsychologyHindi",
+    "#FinanceHindi",
+    "#ViralReelsIndia"
   ],
   "comment_rules": {
     "auto_reply_enabled": true,

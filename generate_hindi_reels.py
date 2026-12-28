@@ -228,8 +228,20 @@ async def synth_beats_tts(reel_id: str, voice: str, rate: str, beats_dir: Path) 
     for idx, (narration, *_rest) in enumerate(REEL_BEATS[reel_id], start=1):
         mp3_path = beats_dir / f"beat_{idx:02d}.mp3"
         if not mp3_path.exists() or mp3_path.stat().st_size == 0:
-            comm = edge_tts.Communicate(text=narration, voice=voice, rate=rate)
-            await comm.save(str(mp3_path))
+            last_err = None
+            for attempt in range(3):
+                try:
+                    comm = edge_tts.Communicate(text=narration, voice=voice, rate=rate)
+                    await comm.save(str(mp3_path))
+                    if mp3_path.exists() and mp3_path.stat().st_size > 0:
+                        last_err = None
+                        break
+                except Exception as exc:
+                    last_err = exc
+                    await asyncio.sleep(1.0 * (attempt + 1))
+            if last_err is not None or not mp3_path.exists() or mp3_path.stat().st_size == 0:
+                from gtts import gTTS
+                gTTS(text=narration, lang="hi", slow=False).save(str(mp3_path))
         dur = audio_duration(mp3_path)
         out.append((mp3_path, dur))
     return out

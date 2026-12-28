@@ -2,8 +2,7 @@ name: Instagram Cloud Publisher (24/7)
 
 on:
   schedule:
-    # Peak Indian engagement hours (Asia/Kolkata = UTC+05:30, no DST)
-    # Odd minutes avoid GitHub Actions' congested :00/:30 global cron spikes
+    # Backup trigger (primary 24/7 exact-second trigger is cron-job.org -> workflow_dispatch)
     - cron: "23 3 * * *"   # 08:53 AM IST
     - cron: "27 6 * * *"   # 11:57 AM IST
     - cron: "37 9 * * *"   # 03:07 PM IST
@@ -21,6 +20,7 @@ on:
           - status_only
           - verify_only
           - dry_run_publish
+          - refill_and_publish
 
 permissions:
   contents: write
@@ -32,11 +32,12 @@ concurrency:
 jobs:
   run-publisher:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     env:
       IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
       IG_USER_ID: ${{ secrets.IG_USER_ID }}
       PUBLIC_MEDIA_BASE_URL: ${{ secrets.PUBLIC_MEDIA_BASE_URL }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       TZ: Asia/Kolkata
 
     steps:
@@ -53,11 +54,31 @@ jobs:
       - name: Verify unit tests pass before touching Instagram
         run: python3 -m unittest discover -s tests -q
 
-      - name: Check local status
-        run: python3 run.py status
+      - name: Check queue status and whether auto-refill is needed
+        id: queue_check
+        run: |
+          READY=$(python3 run.py status | python3 -c "import sys,json; print(json.load(sys.stdin)['ready_to_publish_now'])")
+          echo "ready_count=$READY" >> "$GITHUB_OUTPUT"
+          echo "Pending Reels ready to publish now: $READY"
+
+      - name: Install media tools for auto-refill (only when queue is empty)
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && (steps.queue_check.outputs.ready_count == '0' || inputs.action == 'refill_and_publish') }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
+          pip install -q -r requirements-media.txt
+
+      - name: Auto-generate a fresh Hindi Reel when queue is empty
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && (steps.queue_check.outputs.ready_count == '0' || inputs.action == 'refill_and_publish') }}
+        run: |
+          if [ "${{ inputs.action }}" = "refill_and_publish" ]; then
+            python3 cloud_factory.py --force
+          else
+            python3 cloud_factory.py
+          fi
 
       - name: Verify live Instagram account connection
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'verify_only' || inputs.action == 'publish_and_reply' }}
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'verify_only' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: python3 run.py verify
 
       - name: Dry-run next Reel preview
@@ -65,25 +86,25 @@ jobs:
         run: python3 run.py publish-next --dry-run
 
       - name: Publish next queued Reel/Story
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: python3 run.py publish-next
 
       - name: Auto-reply to safe unreplied Hindi comments
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: python3 run.py auto-reply --limit 5
 
       - name: Print daily report
         if: always()
         run: python3 run.py daily-report
 
-      - name: Persist updated queue and reply state
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' }}
+      - name: Persist updated queue, used topics, and reply state
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add queue/posts.json state/history.jsonl state/replied_comments.json 2>/dev/null || true
+          git add queue/posts.json state/history.jsonl state/replied_comments.json state/used_topics.json 2>/dev/null || true
           if ! git diff --cached --quiet; then
-            git commit -m "chore(state): update queue and reply logs"
+            git commit -m "chore(state): update queue, used topics, and reply logs"
             git push
           else
             echo "No state changes to commit."

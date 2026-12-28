@@ -1,0 +1,229 @@
+{
+  "topics": [
+    {
+      "id": "auto_fin_01_sip_vs_fd",
+      "niche": "FINANCE HACK",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "500 RUPAYE SIP vs FD SACH",
+      "caption": "Roz sirf ₹17 bachao = mahine ki ₹500 SIP! 📈\n\n20 saal baad FD mein lagbhag ₹2.4 Lakh milenge, par 12% average SIP mein ₹4.9 Lakh+ ho sakte hain (compounding ka jadoo!).\n\nSave karo aur aaj hi apni pehli SIP ke baare mein research shuru karo! ⚠️ Educational info only, financial advice nahi.",
+      "hashtags": ["#FinanceHindi", "#SIPHindi", "#MoneyTipsIndia", "#MiddleClassIndia", "#HindiReels"],
+      "theme": {"bg1": "#081C15", "bg2": "#0B0F1A", "accent": "#52B788", "accent2": "#FFD166"},
+      "beats": [
+        ["महीने के सिर्फ पाँच सौ रुपये एफडी में रखने और एसआईपी में डालने में कितना फर्क है?", "MONEY TRUTH", "SIP vs FD", "₹500/month: SIP ya FD — kaun jeetega?"],
+        ["बीस साल में छह परसेंट एफडी आपको करीब दो लाख चालीस हज़ार रुपये देगी।", "FIXED DEPOSIT", "~₹2.4 LAKH", "FD (6%): 20 saal mein ~₹2.4 Lakh"],
+        ["वहीं बारह परसेंट औसत रिटर्न वाली एसआईपी कंपाउंडिंग से करीब पाँच लाख तक पहुंच सकती है।", "POWER OF SIP", "~₹4.9 LAKH", "SIP (12% avg): 20 saal mein ~₹4.9 Lakh!"],
+        ["देर मत करो, छोटा शुरू करो और ऐसी स्मार्ट फाइनेंस रील्स के लिए सेव और फॉलो करो।", "START SMALL", "SAVE THIS", "Chhota shuru karo — Save & Follow karo!"]
+      ]
+    },
+    {
+      "id": "auto_psy_01_ben_franklin",
+      "niche": "DARK PSYCHOLOGY",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "DUSHMAN KO DOST BANAO!",
+      "caption": "Koi aapse bina wajah nafrat karta hai? Ye psychological trick try karo! 🧠\n\nIse kehte hain Ben Franklin Effect: kisi ko pasand karne ke liye uski madad mat karo — usse EK chhoti si madad maang lo (jaise pen ya book). Uska dimag khud sochega: 'Maine madad ki matlab mujhe ye pasand hai!'\n\nTry karke result comment mein batana!",
+      "hashtags": ["#DarkPsychologyHindi", "#PsychologyHindi", "#MindTricksHindi", "#MentalismHindi", "#HindiReels"],
+      "theme": {"bg1": "#1A0B2E", "bg2": "#090D16", "accent": "#FFB703", "accent2": "#8ECAE6"},
+      "beats": [
+        ["अगर कोई आपको पसंद नहीं करता, तो उसे अपनी तरफ करने की एक अजीब ट्रिक है।", "MIND TRICK", "HATE -> LIKE", "Dushman ko dost kaise banayein?"],
+        ["इसे कहते हैं बेन फ्रैंकलिन इफेक्ट। खुद मदद करने के बजाय उनसे एक छोटी सी मदद मांग लो।", "PSYCHOLOGY", "ASK A FAVOR", "1 chhoti si madad maang lo (pen ya advice)."],
+        ["उनका दिमाग कन्फ्यूज़ होता है और खुद मान लेता है कि शायद मैं इसे पसंद करता हूँ, इसलिए मदद की।", "BRAIN HACK", "INSTANT SHIFT", "Dimag sochta hai: 'Maine madad ki = mujhe pasand hai!'"],
+        ["इसे सेव करो और ऐसी ही साइकोलॉजी ट्रिक्स के लिए फॉलो करो।", "MENTALISTT", "SAVE & TRY", "Save karo aur try karke batao!"]
+      ]
+    },
+    {
+      "id": "auto_car_01_salary_script",
+      "niche": "CAREER HACK",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "SALARY DOUBLE KARNE KI LINE",
+      "caption": "Interview mein jab HR pooche 'Expected CTC kya hai?' toh pehle number mat bolo! 💼\n\nBolo: 'Is role ka budgeted range kya rakha hai? Main uske hisaab se discuss karna chahunga.'\n\nSave karo ye line — agle interview mein hazaaron ya laakhon bach jaayenge!",
+      "hashtags": ["#CareerTipsHindi", "#SalaryNegotiation", "#InterviewTipsIndia", "#JobTipsHindi", "#HindiReels"],
+      "theme": {"bg1": "#0D1B2A", "bg2": "#1B263B", "accent": "#00F5D4", "accent2": "#FFB703"},
+      "beats": [
+        ["इंटरव्यू में जब एचआर पूछे कि आपकी एक्सपेक्टेड सैलरी क्या है, तो कभी पहला नंबर मत बोलो।", "INTERVIEW TRAP", "DON'T SAY FIRST", "HR ko pehle salary number kabhi mat bolo!"],
+        ["अगर आपने कम बोल दिया, तो कंपनी वही लॉक कर देगी। इसके बजाय ये एक लाइन बोलो।", "BIG MISTAKE", "LOCKED LOW", "Kam number bola = wahi salary fix ho jayegi!"],
+        ["पूछो कि इस रोल के लिए आपका बजट रेंज क्या है, ताकि मैं उसके हिसाब से बता सकूँ।", "EXACT SCRIPT", "ASK THE RANGE", "'Is role ka budgeted range kya hai?'"],
+        ["ये स्क्रिप्ट सेव करो और उस दोस्त को भेजो जो जॉब ढूँढ रहा है।", "SMART MOVE", "SAVE & SHARE", "Save karo aur job-seeker dost ko bhejo!"]
+      ]
+    },
+    {
+      "id": "auto_tech_01_phone_battery",
+      "niche": "TECH & AI HACK",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "PHONE KI 2 HIDDEN SETTINGS",
+      "caption": "Phone ki battery din ke beech mein hi khatam ho jaati hai? 🔋\n\nAbhi ye 2 settings band karo:\n1. Background App Refresh (sirf kaam ke apps rakho)\n2. Wi-Fi & Bluetooth Scanning (Settings → Location)\n\nBackup turant badhta dikhega! Save karo aur share karo.",
+      "hashtags": ["#TechTipsHindi", "#SmartphoneHacks", "#AndroidTipsHindi", "#TechIndia", "#HindiReels"],
+      "theme": {"bg1": "#071E26", "bg2": "#0C0F1D", "accent": "#38BDF8", "accent2": "#22C55E"},
+      "beats": [
+        ["क्या आपके फोन की बैटरी भी शाम होने से पहले ही दम तोड़ देती है?", "BATTERY DRAIN", "DEAD BY 5 PM?", "Kya phone battery jaldi khatam ho jaati hai?"],
+        ["तो आज ही अपने फोन की दो छुपी हुई सेटिंग्स बंद कर दो।", "QUICK FIX", "2 SETTINGS OFF", "Ye 2 hidden settings abhi band karo!"],
+        ["पहली: बैकग्राउंड ऐप रिफ्रेश। दूसरी: लोकेशन के अंदर वाईफाई और ब्लूटूथ स्कैनिंग बंद करो।", "DO THIS NOW", "BG + SCAN OFF", "Background refresh aur Wi-Fi scanning OFF!"],
+        ["बैटरी लाइफ तुरंत बेहतर होगी। रील सेव करो और फॉलो करो।", "PRO TIP", "SAVE & CHECK", "Battery backup badhega — Save karo!"]
+      ]
+    },
+    {
+      "id": "auto_psy_02_eye_contact",
+      "niche": "BODY LANGUAGE",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "CONFIDENT DIKHNE KA 70/30 RULE",
+      "caption": "Baat karte waqt eye contact kaise rakhein bina creepy lage? 👀✨\n\nFollow karo 70/30 rule:\n• Sunte waqt 70% eye contact\n• Bolte waqt 50% eye contact\n\nNa zyada ghoorna, na nazrein churana — instant charisma aur respect!",
+      "hashtags": ["#BodyLanguageHindi", "#ConfidenceTipsHindi", "#PsychologyHindi", "#CommunicationHindi", "#HindiReels"],
+      "theme": {"bg1": "#1F1226", "bg2": "#0B132B", "accent": "#F72585", "accent2": "#4CC9F0"},
+      "beats": [
+        ["बात करते वक्त नज़रें मिलाएँ या नहीं? ज़्यादा घूरो तो अजीब, नज़र चुराओ तो डरपोक लगते हो।", "AWKWARD TRAP", "EYE CONTACT", "Zyada ghoorna creepy, churana weak lagta hai!"],
+        ["सही तरीका है साइकोलॉजी का सत्तर पचास रूल।", "SIMPLE RULE", "70 / 50 RULE", "Use karo confident log ka 70/50 rule!"],
+        ["सुनते वक्त सत्तर परसेंट आई कॉन्टैक्ट रखो, और बोलते वक्त करीब पचास परसेंट।", "HOW TO DO IT", "LISTEN 70% • TALK 50%", "Sunte waqt 70%, bolte waqt 50% eye contact."],
+        ["अगली बातचीत में ट्राय करो और ऐसे ही हिंदी माइंड ट्रिक्स के लिए फॉलो करो।", "INSTANT AURA", "TRY TODAY", "Instant confidence — Save & Follow karo!"]
+      ]
+    },
+    {
+      "id": "auto_fin_02_rule_of_72",
+      "niche": "FINANCE HACK",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "PAISA DOUBLE KAB HOGA? (72 RULE)",
+      "caption": "Bina calculator ke 2 second mein jaano aapka paisa DOUBLE kab hoga! 🧮💰\n\nFormula: 72 ÷ Interest Rate\n• 6% FD → 72 ÷ 6 = 12 saal\n• 12% Mutual Fund avg → 72 ÷ 12 = 6 saal!\n• 3% Savings Account → 24 saal 😳\n\nSave karo ye golden money rule! ⚠️ Educational only.",
+      "hashtags": ["#FinanceHindi", "#MoneyRule72", "#InvestingIndia", "#FinancialLiteracyHindi", "#HindiReels"],
+      "theme": {"bg1": "#141E30", "bg2": "#0A0F14", "accent": "#FFD166", "accent2": "#06D6A0"},
+      "beats": [
+        ["क्या आपका पैसा बारह साल में डबल हो रहा है या सिर्फ छह साल में? दो सेकंड में पता करो।", "MONEY MATH", "RULE OF 72", "Paisa double kab hoga? 2 second mein jaano!"],
+        ["बस बयाहत्तर को अपने इंटरेस्ट रेट से डिवाइड कर दो।", "EASY FORMULA", "72 ÷ RATE", "Formula: 72 ko interest rate se divide karo."],
+        ["छह परसेंट एफडी मतलब बारह साल। बारह परसेंट औसत रिटर्न मतलब सिर्फ छह साल में डबल।", "FAST CHECK", "12 YRS vs 6 YRS", "6% FD = 12 saal · 12% avg = sirf 6 saal!"],
+        ["सेविंग अकाउंट में पैसा सिर्फ सोता है। ये रील सेव करो और दोस्तों को शेयर करो।", "SMART MONEY", "SAVE & SHARE", "Save karo aur smart investor bano!"]
+      ]
+    },
+    {
+      "id": "auto_stu_01_pomodoro_fix",
+      "niche": "STUDY & FOCUS",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "25 MIN NAHI — 52/17 RULE TRY KARO",
+      "caption": "Padhte waqt 10 minute mein neend aa jaati hai? Pomodoro chhodo, 52/17 rule try karo! 📚⏱️\n\nResearch ke hisaab se top performers 52 minute pure deep focus se padhte/kaam karte hain, aur phir 17 minute bina phone ke break lete hain.\n\nExam preparation ke liye save karo!",
+      "hashtags": ["#StudyTipsHindi", "#FocusHacks", "#ProductivityHindi", "#StudentIndia", "#HindiReels"],
+      "theme": {"bg1": "#101935", "bg2": "#1A1423", "accent": "#72EFDD", "accent2": "#FFBE0B"},
+      "beats": [
+        ["अगर पच्चीस मिनट का पोमोडोरो आपके लिए काम नहीं कर रहा, तो ये नया रूल ट्राय करो।", "STUDY HACK", "52 / 17 RULE", "Pomodoro chhodo — ye 52/17 rule try karo!"],
+        ["एक रिसर्च के मुताबिक टॉप परफॉर्मर्स बावन मिनट बिना किसी डिस्ट्रैक्शन के डीप फोकस करते हैं।", "DEEP FOCUS", "52 MIN WORK", "52 min pure focus — phone door rakho."],
+        ["और फिर सत्रह मिनट का असली ब्रेक लेते हैं, बिना इंस्टाग्राम स्क्रॉल किए।", "TRUE BREAK", "17 MIN REST", "17 min asli break — bina phone ke!"],
+        ["अगले स्टडी सेशन में आज़माओ और अभी इस रील को सेव कर लो।", "EXAM HACK", "SAVE THIS", "Exam time pe kaam aayega — Save karo!"]
+      ]
+    },
+    {
+      "id": "auto_psy_03_halo_effect",
+      "niche": "DARK PSYCHOLOGY",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "FIRST IMPRESSION KA 7-SECOND SACH",
+      "caption": "Sirf 7 second mein log aapke baare mein poori raye bana lete hain! 👀\n\nIse kehte hain Halo Effect: agar aapka ek trait strong dikhta hai (clean dressing, straight posture, calm voice), toh dimag maan leta hai ki aap smart aur trustworthy bhi ho!\n\nSave karo aur kal se apply karo!",
+      "hashtags": ["#PsychologyHindi", "#HaloEffect", "#PersonalityHindi", "#MindTricksHindi", "#HindiReels"],
+      "theme": {"bg1": "#1E1128", "bg2": "#0D1321", "accent": "#F4A261", "accent2": "#E76F51"},
+      "beats": [
+        ["लोग आपके बारे में सिर्फ सात सेकंड में फैसला कर लेते हैं कि आप भरोसेमंद हो या नहीं।", "FIRST IMPRESSION", "7 SECONDS", "7 second mein log aapko judge kar lete hain!"],
+        ["साइकोलॉजी में इसे हेलो इफेक्ट कहते हैं। एक अच्छी चीज़ बाकी सबको बेहतर दिखाती है।", "PSYCHOLOGY", "HALO EFFECT", "1 strong habit = poora aura strong!"],
+        ["साफ़ कपड़े, सीधे कंधे और शांत आवाज़ — दिमाग मान लेता है कि ये इंसान स्मार्ट भी है।", "3 QUICK WINS", "POSTURE + VOICE", "Clean look + seedhe kandhe + calm voice."],
+        ["कल से इन तीनों पर ध्यान दो और फॉलो करो और ट्रिक्स के लिए।", "LEVEL UP", "APPLY DAILY", "Save karo aur kal se follow karo!"]
+      ]
+    },
+    {
+      "id": "auto_ai_01_chatgpt_trick",
+      "niche": "TECH & AI HACK",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "AI SE 10X BETTER ANSWER LO!",
+      "caption": "90% log AI se sirf basic sawal poochhte hain aur average jawab paate hain! 🤖\n\nYe 3-part formula use karo:\n1. Role: 'Act like a senior HR / teacher'\n2. Goal: exact kaam batao\n3. Format: bullets, table ya Hinglish script maango\n\nSave karo ye prompt formula!",
+      "hashtags": ["#AITipsHindi", "#ChatGPTIndia", "#TechHindi", "#UpskillIndia", "#HindiReels"],
+      "theme": {"bg1": "#08142B", "bg2": "#0F0A24", "accent": "#4CC9F0", "accent2": "#B5179E"},
+      "beats": [
+        ["नब्बे परसेंट लोग एआई से बेकार जवाब इसलिए पाते हैं क्योंकि वो गलत सवाल पूछते हैं।", "AI MISTAKE", "90% DO IT WRONG", "AI se average jawab kyun milta hai?"],
+        ["अगली बार सिर्फ तीन चीज़ों वाला ये स्मार्ट फॉर्मूला यूज़ करो।", "PROMPT HACK", "3-PART FORMULA", "Har prompt mein ye 3 cheezein daalo!"],
+        ["पहला रोल दो जैसे सीनियर टीचर, दूसरा साफ लक्ष्य बताओ, और तीसरा फॉर्मेट मांगो जैसे बुलेट्स।", "EXACT STEPS", "ROLE + GOAL + FORMAT", "Role • Goal • Format = 10x better output!"],
+        ["जवाब में फर्क देख के हैरान रह जाओगे। सेव करो और शेयर करो।", "WORK SMART", "SAVE FORMULA", "Save karo aur smart AI user bano!"]
+      ]
+    },
+    {
+      "id": "auto_rel_01_say_no",
+      "niche": "COMMUNICATION HACK",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "BINA BURA BANE 'NA' KAISE KAHEIN?",
+      "caption": "Har kisi ko 'HAAN' bolte-bolte khud thak jaate ho? 😔\n\nYe 3 polite Hindi/English lines save karo:\n1. 'Is hafte schedule full hai, agli baar zaroor.'\n2. 'Main isme help nahi kar paunga, par ye try kar sakte ho.'\n3. 'Abhi priority kuch aur hai, samajhne ke liye thanks!'\n\nRespect badhegi, guilt zero!",
+      "hashtags": ["#BoundariesHindi", "#SelfRespectHindi", "#CommunicationSkillsHindi", "#PsychologyHindi", "#HindiReels"],
+      "theme": {"bg1": "#1D1128", "bg2": "#0A192F", "accent": "#FF6B6B", "accent2": "#FFD166"},
+      "beats": [
+        ["जो इंसान हर किसी को हां बोलता है, लोग उसकी इज़्ज़त करना बंद कर देते हैं।", "REALITY CHECK", "STOP SAYING YES", "Har baat pe HAAN = respect khatam!"],
+        ["बिना बुरा बने ना कहना एक बहुत बड़ी सुपरपावर है।", "SELF RESPECT", "POLITE 'NO'", "Bina ladai ke NA kehna seekho!"],
+        ["बस कहो: अभी मेरा शेड्यूल फुल है, या मैं इसमें मदद नहीं कर पाऊंगा पर समझने के लिए शुक्रिया।", "USE THIS LINE", "ZERO GUILT", "'Schedule full hai, samajhne ke liye thanks!'"],
+        ["आत्मसम्मान से बढ़कर कुछ नहीं। सेव करो और ऐसी रील्स के लिए फॉलो करो।", "BOUNDARIES", "SAVE & RESPECT", "Self-respect first — Save karo!"]
+      ]
+    },
+    {
+      "id": "auto_fin_03_credit_card",
+      "niche": "FINANCE HACK",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "MINIMUM DUE KA 40% TRAP!",
+      "caption": "Credit card bill pe sirf 'Minimum Amount Due' bharna sabse mehenga mistake hai! 💳⚠️\n\nBaaki bache amount pe har saal 36% se 42% tak interest lagta hai — aur aap debt cycle mein phans jaate ho.\n\nRule: Jitna cash bank mein hai, card se utna hi kharcha karo! Save karo aur warning share karo.",
+      "hashtags": ["#CreditCardIndia", "#FinanceHindi", "#MoneyMistakes", "#PersonalFinanceHindi", "#HindiReels"],
+      "theme": {"bg1": "#23090E", "bg2": "#0C0E18", "accent": "#FF4D6D", "accent2": "#FFD166"},
+      "beats": [
+        ["क्रेडिट कार्ड बिल पर सिर्फ मिनिमम ड्यू भर रहे हो? आप सबसे बड़ा ट्रैप झेल रहे हो।", "MONEY TRAP", "MINIMUM DUE!", "Minimum Due bharna sabse bada trap hai!"],
+        ["बैंक आपको लेट फीस से तो बचा लेता है, पर बाकी पैसे पर छत्तीस से बयालीस परसेंट ब्याज लगाता है।", "HIDDEN COST", "36%–42% / YEAR", "Baaki amount pe 36–42% yearly interest!"],
+        ["एक ही गोल्डन रूल रखो: जितना पैसा बैंक में हो, कार्ड से उतना ही खर्च करो।", "GOLDEN RULE", "PAY 100% FULL", "Hamesha full bill pay karo — zero debt!"],
+        ["इस वीडियो को सेव करो और अपने दोस्तों को इस जाल से बचाओ।", "STAY SAFE", "SHARE WARNING", "Dost ko bhejo aur bachao!"]
+      ]
+    },
+    {
+      "id": "auto_psy_04_anchor_pricing",
+      "niche": "DARK PSYCHOLOGY",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "MALLS AAPSE ZYADA PAISE KAISE LETE HAIN?",
+      "caption": "₹1,999 ka shirt ₹999 mein dekh ke khushi hui? Aap Anchoring Effect ke shikaar ho gaye! 🏷️🧠\n\nCompanies pehle jaan-bujh kar zyada MRP dikhati hain (anchor), taaki sasta price 'steal deal' lage — bhale hi asli value ₹500 ho!\n\nAgli shopping se pehle ye yaad rakhna!",
+      "hashtags": ["#AnchoringEffect", "#DarkPsychologyHindi", "#ShoppingTricks", "#MoneyPsychology", "#HindiReels"],
+      "theme": {"bg1": "#111827", "bg2": "#090D16", "accent": "#F59E0B", "accent2": "#38BDF8"},
+      "beats": [
+        ["मॉल में दो हज़ार की शर्ट एक हज़ार में देखकर खुशी होती है ना? यही असली ट्रिक है।", "SHOPPING TRAP", "50% OFF ILLUSION", "50% OFF dekh ke turant buy karte ho?"],
+        ["इसे कहते हैं एंकरिंग इफेक्ट। पहला बड़ा प्राइस आपके दिमाग में एंकर बन जाता है।", "PSYCHOLOGY", "ANCHOR EFFECT", "Bada MRP aapke dimag ko fool karta hai!"],
+        ["इसलिए नकली एमआरपी देखकर चीज़ सस्ती लगती है, भले उसकी असली वैल्यू पांच सौ रुपये हो।", "REALITY CHECK", "CHECK TRUE VALUE", "MRP nahi, asli value dekh ke buy karo!"],
+        ["अगली सेल से पहले खुद से पूछना: क्या मुझे ये सच में चाहिए? सेव करो।", "BE SMART", "SAVE BEFORE SALE", "Sale se pehle yaad rakhna — Save karo!"]
+      ]
+    },
+    {
+      "id": "auto_car_02_resume_mistake",
+      "niche": "CAREER HACK",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "RESUME 6 SECOND MEIN REJECT KYUN?",
+      "caption": "HR ek resume ko sirf 6 se 8 second dekhta hai! 📄⏱️\n\nYe 3 galtiyan turant hatao:\n1. 2-page lamba resume (fresher = 1 page)\n2. Generic lines ('Hardworking team player')\n3. Numbers missing (har project mein impact + numbers likho)\n\nSave karo aur apna resume upgrade karo!",
+      "hashtags": ["#ResumeTipsIndia", "#CareerTipsHindi", "#JobSearchIndia", "#FresherTips", "#HindiReels"],
+      "theme": {"bg1": "#0B192C", "bg2": "#13293D", "accent": "#2EC4B6", "accent2": "#FF9F1C"},
+      "beats": [
+        ["क्या आपका रेज़्यूमे भी हर बार बिना इंटरव्यू कॉल के रिजेक्ट हो जाता है?", "JOB ALERT", "6-SECOND SCAN", "HR resume ko sirf 6 second dekhta hai!"],
+        ["ज्यादातर फ्रेशर्स रेज़्यूमे को दो पेज का और भारी पैराग्राफ से भर देते हैं।", "BIG MISTAKE", "TOO LONG", "Lamba paragraph aur 2 page mat banao!"],
+        ["हमेशा एक पेज रखो, स्किल्स टॉप पर डालो और हर प्रोजेक्ट में नंबर्स और रिजल्ट लिखो।", "WINNING FIX", "1 PAGE + NUMBERS", "1 Page • Clear Skills • Real Numbers!"],
+        ["ये रील सेव करो और आज ही अपना रेज़्यूमे अपडेट करो।", "GET HIRED", "UPDATE TODAY", "Save karo aur resume upgrade karo!"]
+      ]
+    },
+    {
+      "id": "auto_psy_05_pratfall_effect",
+      "niche": "PSYCHOLOGY FACT",
+      "voice": "hi-IN-MadhurNeural",
+      "headline": "PERFECT LOG KAM PASAND KYUN AATE HAIN?",
+      "caption": "Perfect banne ki koshish mat karo — thodi imperfection aapko zyada lovable banati hai! 😊\n\nIse kehte hain Pratfall Effect: jab ek smart/capable insaan chhoti si human mistake karta hai, toh log usse door nahi hote — balki aur zyada connect feel karte hain!\n\nBe real, not perfect!",
+      "hashtags": ["#PsychologyHindi", "#HumanBehaviorHindi", "#SelfGrowthHindi", "#MentalismHindi", "#HindiReels"],
+      "theme": {"bg1": "#1C1427", "bg2": "#0F172A", "accent": "#A78BFA", "accent2": "#FBBF24"},
+      "beats": [
+        ["जो इंसान हर चीज़ में परफेक्ट दिखता है, लोग उससे ज़्यादा कनेक्ट क्यों नहीं कर पाते?", "STRANGE FACT", "TOO PERFECT?", "Perfect log kam relatable kyun lagte hain?"],
+        ["साइकोलॉजी में इसे प्रैटफॉल इफेक्ट कहते हैं।", "PSYCHOLOGY", "PRATFALL EFFECT", "Real imperfections log ko pasand aate hain!"],
+        ["जब एक काबिल इंसान छोटी सी गलती मान लेता है, तो वह ज़्यादा असली और भरोसेमंद लगता है।", "REAL TRUST", "BE HUMAN", "Galti maanne se trust aur pyaar badhta hai."],
+        ["परफेक्ट नहीं, असली बनो। और ऐसी स्मार्ट हिंदी रील्स के लिए फॉलो करो।", "MENTALISTT", "BE REAL", "Real bano — Save & Follow karo!"]
+      ]
+    },
+    {
+      "id": "auto_stu_02_recall_hack",
+      "niche": "STUDY & FOCUS",
+      "voice": "hi-IN-SwaraNeural",
+      "headline": "BOOK BAND KARKE PADHO (ACTIVE RECALL)",
+      "caption": "Baar-baar notes highlight karne se yaad nahi hota! 📖❌\n\nActive Recall use karo: 1 page padho → book band karo → khud ko bina dekhe 3 main points samjhao! Memory 2x faster strong hoti hai.\n\nHar student ko bhejo!",
+      "hashtags": ["#ActiveRecall", "#StudyTipsHindi", "#ExamTipsIndia", "#MemoryHacks", "#HindiReels"],
+      "theme": {"bg1": "#0D1B2A", "bg2": "#191124", "accent": "#4ECDC4", "accent2": "#FFE66D"},
+      "beats": [
+        ["नोट्स बार-बार पढ़ने और हाइलाइट करने के बाद भी एग्ज़ाम में सब भूल जाते हो?", "STUDY TRAP", "PASSIVE READING", "Highlight karne se memory strong nahi hoti!"],
+        ["टॉपर्स का असली सीक्रेट है एक्टिव रिकॉल तकनीक।", "TOPPER SECRET", "ACTIVE RECALL", "Book band karke padhna = 2x memory!"],
+        ["एक पेज पढ़ो, किताब बंद करो और बिना देखे खुद को तीन मुख्य पॉइंट्स लिखकर सुनाओ।", "DO THIS STEP", "READ -> CLOSE -> SAY", "1 page padho → close karo → yaad karo!"],
+        ["सिर्फ एक हफ्ते में रिजल्ट देखो। अभी सेव करो और दोस्तों को भेजो।", "EXAM WIN", "SAVE & SHARE", "Har student dost ko share karo!"]
+      ]
+    }
+  ]
+}
