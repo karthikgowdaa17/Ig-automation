@@ -1,0 +1,16 @@
+name: Temporary Cron Probe
+
+on:
+  schedule:
+    - cron: "45 13 * * *"  # 2026-12-28 19:15 IST (one-time proof test)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Record exact trigger time
+        run: echo "CRON_PROBE_FIRED event=${{ github.event_name }} utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
