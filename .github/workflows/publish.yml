@@ -1,13 +1,8 @@
 name: Instagram Cloud Publisher (24/7)
 
 on:
-  schedule:
-    # Backup trigger (primary 24/7 exact-second trigger is cron-job.org -> workflow_dispatch)
-    - cron: "23 3 * * *"   # 08:53 AM IST
-    - cron: "27 6 * * *"   # 11:57 AM IST
-    - cron: "37 9 * * *"   # 03:07 PM IST
-    - cron: "19 12 * * *"  # 05:49 PM IST
-    - cron: "41 15 * * *"  # 09:11 PM IST
+  # Triggered exclusively by cron-job.org (exact 9 AM, 12 PM, 3 PM, 6 PM, 9 PM IST)
+  # Built-in GitHub `schedule` removed to avoid duplicate runs (10/day instead of 5/day)
   workflow_dispatch:
     inputs:
       action:
