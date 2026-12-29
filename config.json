@@ -1,6 +1,6 @@
 {
   "account_label": "mentalistt.___",
-  "niche": "Psychology, Mind Tricks, Viral Facts & Smart Life Tips",
+  "niche": "Dark Psychology, Body Language, Mind Reading, Charisma & Human Behavior",
   "language": "hindi",
   "voiceover": {
     "required": true,
@@ -22,11 +22,11 @@
   "graph_api_version": "v27.0",
   "max_hashtags": 5,
   "default_hashtags": [
-    "#HindiReels",
-    "#IndiaReels",
+    "#DarkPsychologyHindi",
+    "#BodyLanguageHindi",
+    "#MentalismHindi",
     "#PsychologyHindi",
-    "#FinanceHindi",
-    "#ViralReelsIndia"
+    "#HindiReels"
   ],
   "comment_rules": {
     "auto_reply_enabled": true,

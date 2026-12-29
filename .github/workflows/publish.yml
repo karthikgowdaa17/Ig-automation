@@ -88,16 +88,18 @@ jobs:
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: python3 run.py auto-reply --limit 5
 
-      - name: Print daily report
+      - name: Print daily report and track growth
         if: always()
-        run: python3 run.py daily-report
+        run: |
+          python3 run.py daily-report
+          python3 track_growth.py || true
 
       - name: Persist updated queue, used topics, and reply state
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add queue/posts.json state/history.jsonl state/replied_comments.json state/used_topics.json 2>/dev/null || true
+          git add queue/posts.json state/history.jsonl state/replied_comments.json state/used_topics.json state/growth_log.jsonl 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "chore(state): update queue, used topics, and reply logs"
             git push
