@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto_fin_01_sip_vs_fd",
+    "type": "reel",
+    "status": "published",
+    "scheduled_slot_ist": "",
+    "caption": "Roz sirf ₹17 bachao = mahine ki ₹500 SIP! 📈\n\n20 saal baad FD mein lagbhag ₹2.4 Lakh milenge, par 12% average SIP mein ₹4.9 Lakh+ ho sakte hain (compounding ka jadoo!).\n\nSave karo aur aaj hi apni pehli SIP ke baare mein research shuru karo! ⚠️ Educational info only, financial advice nahi.",
+    "hashtags": [
+      "#FinanceHindi",
+      "#SIPHindi",
+      "#MoneyTipsIndia",
+      "#MiddleClassIndia",
+      "#HindiReels"
+    ],
+    "script": "Auto Hindi (hi-IN-MadhurNeural): 500 RUPAYE SIP vs FD SACH",
+    "story_text": "",
+    "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/auto_fin_01_sip_vs_fd.mp4",
+    "media_file": "",
+    "cover_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/auto_fin_01_sip_vs_fd_cover.png",
+    "created_at": "2026-12-29T18:02:36+05:30",
+    "published_at": "2026-12-29T18:03:18+05:30",
+    "ig_media_id": "17971631319213168",
+    "error": ""
+  },
+  {
     "id": "post-758fde11",
     "type": "reel",
     "status": "published",
