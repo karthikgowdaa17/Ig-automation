@@ -58,7 +58,7 @@
   {
     "id": "hi_dec29_02_emi_trap",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "scheduled_slot_ist": "12:00",
     "caption": "No-Cost EMI free nahi hoti! 💳⚠️\n\n1. Bank processing fee + 18% GST chupke se kat jaata hai\n2. Card limit block ho jaati hai\n3. Mehengi cheezein 'sasti' lagne lagti hain aur aap over-spend kar dete ho!\n\nSave karo aur us dost ko bhejo jo har phone EMI pe leta hai! Educational info only.",
     "hashtags": [
@@ -74,8 +74,8 @@
     "media_file": "",
     "cover_url": "https://github.com/karthikgowdaa17/ig-media-cdn/releases/download/v3-hindi-dec29/hi_dec29_02_emi_trap_cover.png",
     "created_at": "2026-12-28T19:56:50+05:30",
-    "published_at": "",
-    "ig_media_id": "",
+    "published_at": "2026-12-29T09:02:07+05:30",
+    "ig_media_id": "17877032868648203",
     "error": ""
   },
   {
