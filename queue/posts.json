@@ -1,5 +1,28 @@
 [
   {
+    "id": "auto_tech_01_phone_battery",
+    "type": "reel",
+    "status": "published",
+    "scheduled_slot_ist": "",
+    "caption": "Phone ki battery din ke beech mein hi khatam ho jaati hai? 🔋\n\nAbhi ye 2 settings band karo:\n1. Background App Refresh (sirf kaam ke apps rakho)\n2. Wi-Fi & Bluetooth Scanning (Settings → Location)\n\nBackup turant badhta dikhega! Save karo aur share karo.",
+    "hashtags": [
+      "#TechTipsHindi",
+      "#SmartphoneHacks",
+      "#AndroidTipsHindi",
+      "#TechIndia",
+      "#HindiReels"
+    ],
+    "script": "Auto Hindi (hi-IN-MadhurNeural): PHONE KI 2 HIDDEN SETTINGS",
+    "story_text": "",
+    "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/auto_tech_01_phone_battery.mp4",
+    "media_file": "",
+    "cover_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/auto_tech_01_phone_battery_cover.png",
+    "created_at": "2026-12-29T23:01:07+05:30",
+    "published_at": "2026-12-29T23:01:53+05:30",
+    "ig_media_id": "18293261119290590",
+    "error": ""
+  },
+  {
     "id": "auto_car_01_salary_script",
     "type": "reel",
     "status": "published",
