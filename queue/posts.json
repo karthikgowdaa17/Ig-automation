@@ -71,7 +71,7 @@
   {
     "id": "hi_dec30_04_curiosity_gap",
     "type": "reel",
-    "status": "pending",
+    "status": "published",
     "scheduled_slot_ist": "18:00",
     "caption": "Ek baar mein apni poori kitab khol ke mat rakh do — thoda mystery chhodo! 🚪✨\n\nIse kehte hain Information Gap Theory: insaan ka dimag sirf usi cheez ke baare mein baar-baar sochta hai jo adhoori ho.\n\nHar baat 100% explain karne ke bajaye 10% curiosity chhod do — log khud aapse dobara baat karenge!",
     "hashtags": [
@@ -87,8 +87,8 @@
     "media_file": "",
     "cover_url": "https://github.com/karthikgowdaa17/ig-media-cdn/releases/download/v4-mentalistt-dec30/hi_dec30_04_curiosity_gap_cover.png",
     "created_at": "2026-12-30T02:43:16+05:30",
-    "published_at": "",
-    "ig_media_id": "",
+    "published_at": "2026-12-30T18:02:55+05:30",
+    "ig_media_id": "18115857800261280",
     "error": ""
   },
   {
