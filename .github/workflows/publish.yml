@@ -49,22 +49,33 @@ jobs:
       - name: Verify unit tests pass before touching Instagram
         run: python3 -m unittest discover -s tests -q
 
-      - name: Check queue status and whether auto-refill is needed
+      - name: Check queue status and pace guard
         id: queue_check
         run: |
-          READY=$(python3 run.py status | python3 -c "import sys,json; print(json.load(sys.stdin)['ready_to_publish_now'])")
-          echo "ready_count=$READY" >> "$GITHUB_OUTPUT"
-          echo "Pending Reels ready to publish now: $READY"
+          python3 - <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          sys.path.insert(0, '.')
+          from content_engine import check_publish_pace, load_json, resolve_media_url
+          cfg = load_json(Path('config.json'), {})
+          q = load_json(Path('queue/posts.json'), [])
+          ready = sum(1 for x in q if x.get('status') == 'pending' and resolve_media_url(x))
+          skip = check_publish_pace(Path('state/history.jsonl'), int(cfg.get('posts_per_day', 2)), float(cfg.get('min_hours_between_posts', 6)))
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as fh:
+              fh.write(f"ready_count={ready}\n")
+              fh.write(f"pace_ok={'false' if skip else 'true'}\n")
+          print(f"ready={ready}, pace_skip={skip}")
+          PY
 
-      - name: Install media tools for auto-refill (only when queue is empty)
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && (steps.queue_check.outputs.ready_count == '0' || inputs.action == 'refill_and_publish') }}
+      - name: Install media tools for auto-refill (only when queue is empty and pace allows)
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
           pip install -q -r requirements-media.txt
 
-      - name: Auto-generate a fresh Hindi Reel when queue is empty
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && (steps.queue_check.outputs.ready_count == '0' || inputs.action == 'refill_and_publish') }}
+      - name: Auto-generate a fresh Hindi Reel when queue is empty and pace allows
+        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
         run: |
           if [ "${{ inputs.action }}" = "refill_and_publish" ]; then
             python3 cloud_factory.py --force
@@ -80,9 +91,14 @@ jobs:
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.action == 'dry_run_publish' }}
         run: python3 run.py publish-next --dry-run
 
-      - name: Publish next queued Reel/Story
+      - name: Publish next queued Reel/Story (enforces 2/day + 6h spacing)
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
-        run: python3 run.py publish-next
+        run: |
+          if [ "${{ inputs.action }}" = "refill_and_publish" ]; then
+            python3 run.py publish-next
+          else
+            python3 run.py publish-next --respect-pace
+          fi
 
       - name: Auto-reply to safe unreplied Hindi comments
         if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}

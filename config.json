@@ -11,13 +11,13 @@
     "rate": "+5%",
     "venv_python": "python3"
   },
-  "posts_per_day": 5,
+  "posts_per_day": 2,
+  "min_hours_between_posts": 6,
+  "auto_first_comment": true,
+  "auto_companion_story": true,
   "schedule_ist": [
-    "09:00",
-    "12:00",
-    "15:00",
-    "18:00",
-    "21:00"
+    "12:30",
+    "20:30"
   ],
   "graph_api_version": "v27.0",
   "max_hashtags": 5,

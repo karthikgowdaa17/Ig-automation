@@ -253,6 +253,13 @@ class InstagramGraphClient:
             data={"message": message},
         )
 
+    def post_comment(self, media_id: str, message: str) -> Dict[str, Any]:
+        return self._request(
+            "POST",
+            f"{media_id}/comments",
+            data={"message": message},
+        )
+
     @staticmethod
     def exchange_long_lived_token(
         app_id: str,

@@ -376,6 +376,8 @@ def main() -> int:
         max_hashtags=int(cfg.get("max_hashtags", 5)),
         media_url=f"{base_url}/{mp4.name}",
         cover_url=f"{base_url}/{cover.name}",
+        story_image_url=f"{base_url}/{cover.name}",
+        first_comment=topic.get("first_comment", "Sacchi batao: ye aapne kabhi notice kiya hai? 1 = YES · 2 = NEVER 👇"),
         script=f"Auto Hindi ({topic['voice']}): {topic['headline']}",
     )
     item["id"] = topic["id"]

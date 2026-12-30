@@ -94,6 +94,8 @@ def create_queue_item(
     story_text: str = "",
     scheduled_slot_ist: str = "",
     cover_url: str = "",
+    first_comment: str = "",
+    story_image_url: str = "",
 ) -> Dict[str, Any]:
     post_type_norm = post_type.strip().lower()
     if post_type_norm not in ("reel", "story"):
@@ -112,6 +114,8 @@ def create_queue_item(
         "media_url": media_url.strip(),
         "media_file": media_file.strip(),
         "cover_url": cover_url.strip(),
+        "first_comment": first_comment.strip(),
+        "story_image_url": story_image_url.strip(),
         "created_at": utc_now_iso(),
         "published_at": "",
         "ig_media_id": "",
@@ -173,3 +177,44 @@ def pick_rule_based_reply(text: str, comment_rules: Dict[str, Any]) -> str:
             if match.lower() in text_lower:
                 return str(rule.get("reply", "")).strip()
     return str(comment_rules.get("fallback_reply", "")).strip()
+
+
+def check_publish_pace(
+    history_path: Path,
+    max_per_day: int = 2,
+    min_gap_hours: float = 6.0,
+) -> Optional[str]:
+    """Return a skip reason if daily cap or minimum gap between Reels would be violated."""
+    if not history_path.exists():
+        return None
+    now = datetime.now().astimezone()
+    today = now.date().isoformat()
+    published_today = 0
+    latest_dt: Optional[datetime] = None
+    for raw in history_path.read_text(encoding="utf-8").splitlines():
+        if not raw.strip():
+            continue
+        try:
+            rec = json.loads(raw)
+        except ValueError:
+            continue
+        if rec.get("event") != "published":
+            continue
+        at_str = str(rec.get("at", "")).strip()
+        if not at_str:
+            continue
+        try:
+            dt = datetime.fromisoformat(at_str.replace("Z", "+00:00")).astimezone()
+        except ValueError:
+            continue
+        if dt.date().isoformat() == today:
+            published_today += 1
+        if latest_dt is None or dt > latest_dt:
+            latest_dt = dt
+    if max_per_day > 0 and published_today >= max_per_day:
+        return f"daily_cap_reached:{published_today}/{max_per_day}"
+    if latest_dt is not None and min_gap_hours > 0:
+        gap_h = (now - latest_dt).total_seconds() / 3600.0
+        if gap_h < min_gap_hours:
+            return f"min_gap_not_met:{gap_h:.1f}h<{min_gap_hours}h"
+    return None

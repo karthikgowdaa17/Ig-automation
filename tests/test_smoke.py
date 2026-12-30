@@ -127,6 +127,30 @@ class GraphClientMockTests(unittest.TestCase):
         self.assertEqual(res["id"], "rep-1")
         mock_req.assert_called_once_with("POST", "c-42/replies", data={"message": "Shukriya bhai!"})
 
+    def test_post_comment(self) -> None:
+        client = InstagramGraphClient(access_token="fake-token", ig_user_id="12345")
+        with patch.object(client, "_request", return_value={"id": "c-99"}) as mock_req:
+            res = client.post_comment("m-7", "1 ya 2? Comment karo!")
+        self.assertEqual(res["id"], "c-99")
+        mock_req.assert_called_once_with("POST", "m-7/comments", data={"message": "1 ya 2? Comment karo!"})
+
+    def test_check_publish_pace(self) -> None:
+        from datetime import datetime, timedelta
+        from content_engine import check_publish_pace
+
+        with tempfile.TemporaryDirectory() as td:
+            hist = Path(td) / "history.jsonl"
+            now = datetime.now().astimezone()
+            hist.write_text(json.dumps({"event": "published", "at": (now - timedelta(hours=1)).isoformat()}) + "\n")
+            self.assertIsNotNone(check_publish_pace(hist, max_per_day=2, min_gap_hours=6))
+            self.assertIsNone(check_publish_pace(hist, max_per_day=2, min_gap_hours=0.5))
+            hist.write_text(
+                json.dumps({"event": "published", "at": (now - timedelta(minutes=30)).isoformat()}) + "\n"
+                + json.dumps({"event": "published", "at": (now - timedelta(minutes=15)).isoformat()}) + "\n"
+            )
+            reason = check_publish_pace(hist, max_per_day=2, min_gap_hours=0.1)
+            self.assertTrue(reason and reason.startswith("daily_cap_reached"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -14,6 +14,7 @@ from typing import Any, Dict, List
 from content_engine import (
     append_jsonl,
     build_caption,
+    check_publish_pace,
     create_queue_item,
     is_video_url,
     load_json,
@@ -153,6 +154,15 @@ def cmd_add_post(args: argparse.Namespace) -> int:
 def cmd_publish_next(args: argparse.Namespace) -> int:
     cfg = load_config()
     paths = _paths(cfg)
+    if args.respect_pace and not args.dry_run:
+        skip = check_publish_pace(
+            paths["history"],
+            max_per_day=int(cfg.get("posts_per_day", 2)),
+            min_gap_hours=float(cfg.get("min_hours_between_posts", 6)),
+        )
+        if skip:
+            print(json.dumps({"published": False, "reason": skip}))
+            return 0
     queue: List[Dict[str, Any]] = load_json(paths["queue"], [])
     match = select_next_publishable(queue, post_type=args.type)
     if not match:
@@ -194,20 +204,58 @@ def cmd_publish_next(args: argparse.Namespace) -> int:
         print(str(exc), file=sys.stderr)
         return 1
 
+    media_id = res.get("media_id", "")
     queue[idx]["status"] = "published"
     queue[idx]["published_at"] = utc_now_iso()
-    queue[idx]["ig_media_id"] = res.get("media_id", "")
+    queue[idx]["ig_media_id"] = media_id
     queue[idx]["error"] = ""
     save_json(paths["queue"], queue)
     append_jsonl(paths["history"], {
         "event": "published",
         "post_id": item.get("id"),
         "type": item.get("type"),
-        "ig_media_id": res.get("media_id", ""),
+        "ig_media_id": media_id,
         "media_url": media_url,
         "at": utc_now_iso(),
     })
-    print(json.dumps({"published": True, "post_id": item.get("id"), "ig_media_id": res.get("media_id")}, indent=2))
+
+    # Optional V2 engagement boosters: seed first comment + companion Story (best-effort)
+    first_cmt_res: Dict[str, Any] = {}
+    first_cmt = (item.get("first_comment") or "").strip()
+    if media_id and first_cmt and cfg.get("auto_first_comment", True) and item.get("type") == "reel":
+        try:
+            first_cmt_res = client.post_comment(media_id, first_cmt)
+            append_jsonl(paths["history"], {
+                "event": "first_comment_posted",
+                "post_id": item.get("id"),
+                "ig_media_id": media_id,
+                "comment_id": first_cmt_res.get("id", ""),
+                "at": utc_now_iso(),
+            })
+        except InstagramAPIError as exc:
+            first_cmt_res = {"error": str(exc)}
+
+    story_res: Dict[str, Any] = {}
+    story_url = (item.get("story_image_url") or "").strip()
+    if story_url.startswith("https://") and cfg.get("auto_companion_story", True) and item.get("type") == "reel":
+        try:
+            story_res = client.publish_story(media_url=story_url, is_video=is_video_url(story_url))
+            append_jsonl(paths["history"], {
+                "event": "story_published",
+                "post_id": item.get("id"),
+                "story_media_id": story_res.get("media_id", ""),
+                "at": utc_now_iso(),
+            })
+        except InstagramAPIError as exc:
+            story_res = {"error": str(exc)}
+
+    print(json.dumps({
+        "published": True,
+        "post_id": item.get("id"),
+        "ig_media_id": media_id,
+        "first_comment": first_cmt_res if first_cmt_res else None,
+        "companion_story": story_res.get("media_id") if story_res.get("media_id") else (story_res if story_res else None),
+    }, indent=2, ensure_ascii=False))
     return 0
 
 
@@ -385,6 +433,7 @@ def build_parser() -> argparse.ArgumentParser:
     pub = sub.add_parser("publish-next", help="Publish next ready Reel or Story from queue")
     pub.add_argument("--type", choices=["reel", "story"], default=None)
     pub.add_argument("--dry-run", action="store_true")
+    pub.add_argument("--respect-pace", action="store_true", help="Enforce max posts_per_day and min_hours_between_posts")
 
     fc = sub.add_parser("fetch-comments", help="List unreplied safe comments on recent posts")
     fc.add_argument("--limit", type=int, default=5)
