@@ -1,5 +1,30 @@
 [
   {
+    "id": "m_psy_01_blinking_lie",
+    "type": "reel",
+    "status": "published",
+    "scheduled_slot_ist": "",
+    "caption": "Koi jhooth bol raha hai ya sach? Bas uski blinking rate dekho! 👁️\n\nStress ya jhooth ke waqt insaan pehle blinking rok deta hai, phir achanak tez-tez blink karta hai (brain cognitive load signal).\n\n1 = Sach lagta hai · 2 = Test karunga — comment karo! 👇",
+    "hashtags": [
+      "#DarkPsychologyHindi",
+      "#BodyLanguageHindi",
+      "#MentalismHindi",
+      "#MindReadingHindi",
+      "#HindiReels"
+    ],
+    "script": "Auto Hindi (hi-IN-MadhurNeural): JHOOTH BOLNE WALE KI AANKHEIN!",
+    "story_text": "",
+    "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_01_blinking_lie.mp4",
+    "media_file": "",
+    "cover_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_01_blinking_lie_cover.png",
+    "first_comment": "Sacchi batao: ye aapne kabhi notice kiya hai? 1 = YES · 2 = NEVER 👇",
+    "story_image_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_01_blinking_lie_cover.png",
+    "created_at": "2026-12-31T09:02:55+05:30",
+    "published_at": "2026-12-31T09:03:46+05:30",
+    "ig_media_id": "18126369257096622",
+    "error": ""
+  },
+  {
     "id": "v2_01_secretly_replaced",
     "type": "reel",
     "status": "published",

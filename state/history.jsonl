@@ -23,3 +23,6 @@
 {"event": "published", "post_id": "v2_01_secretly_replaced", "type": "reel", "ig_media_id": "18029364383716224", "media_url": "https://github.com/karthikgowdaa17/ig-media-cdn/releases/download/v5-v2-multiscene/v2_01_secretly_replaced.mp4", "at": "2026-12-31T01:13:37+05:30"}
 {"event": "first_comment_posted", "post_id": "v2_01_secretly_replaced", "ig_media_id": "18029364383716224", "comment_id": "18137998514485952", "at": "2026-12-31T01:13:41+05:30"}
 {"event": "story_published", "post_id": "v2_01_secretly_replaced", "story_media_id": "17964027441269804", "at": "2026-12-31T01:13:56+05:30"}
+{"event": "published", "post_id": "m_psy_01_blinking_lie", "type": "reel", "ig_media_id": "18126369257096622", "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_01_blinking_lie.mp4", "at": "2026-12-31T09:03:46+05:30"}
+{"event": "first_comment_posted", "post_id": "m_psy_01_blinking_lie", "ig_media_id": "18126369257096622", "comment_id": "18479256781187064", "at": "2026-12-31T09:03:49+05:30"}
+{"event": "story_published", "post_id": "m_psy_01_blinking_lie", "story_media_id": "17959142493348165", "at": "2026-12-31T09:03:56+05:30"}
