@@ -46,10 +46,30 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Respect temporary pause window
+        id: pause_check
+        run: |
+          python3 - <<'PY'
+          import os
+          from datetime import datetime, timezone
+          # Paused until Tuesday, Jan 5, 2027 at 11:59:00 PM IST (= 18:29:00 UTC)
+          resume_at = datetime(2027, 1, 5, 18, 29, 0, tzinfo=timezone.utc)
+          now = datetime.now(timezone.utc)
+          paused = now < resume_at
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"paused={'true' if paused else 'false'}\n")
+          if paused:
+              print(f"⏸️ Automation paused until 2027-01-05 23:59 IST (now: {now.isoformat()}). Skipping Instagram actions.")
+          else:
+              print(f"▶️ Pause window ended (now: {now.isoformat()}). Resuming normally.")
+          PY
+
       - name: Verify unit tests pass before touching Instagram
+        if: ${{ steps.pause_check.outputs.paused == 'false' }}
         run: python3 -m unittest discover -s tests -q
 
       - name: Check queue status and pace guard
+        if: ${{ steps.pause_check.outputs.paused == 'false' }}
         id: queue_check
         run: |
           python3 - <<'PY'
@@ -68,14 +88,14 @@ jobs:
           PY
 
       - name: Install media tools for auto-refill (only when queue is empty and pace allows)
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core fonts-liberation
           pip install -q -r requirements-media.txt
 
       - name: Auto-generate a fresh Hindi Reel when queue is empty and pace allows
-        if: ${{ (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') && ((steps.queue_check.outputs.ready_count == '0' && steps.queue_check.outputs.pace_ok == 'true') || inputs.action == 'refill_and_publish') }}
         run: |
           if [ "${{ inputs.action }}" = "refill_and_publish" ]; then
             python3 cloud_factory.py --force
@@ -84,7 +104,7 @@ jobs:
           fi
 
       - name: Verify live Instagram account connection
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'verify_only' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'verify_only' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') }}
         run: python3 run.py verify
 
       - name: Dry-run next Reel preview
@@ -92,7 +112,7 @@ jobs:
         run: python3 run.py publish-next --dry-run
 
       - name: Publish next queued Reel/Story (enforces 2/day + 6h spacing)
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') }}
         run: |
           if [ "${{ inputs.action }}" = "refill_and_publish" ]; then
             python3 run.py publish-next
@@ -101,17 +121,17 @@ jobs:
           fi
 
       - name: Auto-reply to safe unreplied Hindi comments
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') }}
         run: python3 run.py auto-reply --limit 5
 
       - name: Print daily report and track growth
-        if: always()
+        if: ${{ always() && steps.pause_check.outputs.paused == 'false' }}
         run: |
           python3 run.py daily-report
           python3 track_growth.py || true
 
       - name: Persist updated queue, used topics, and reply state
-        if: ${{ github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish' }}
+        if: ${{ steps.pause_check.outputs.paused == 'false' && (github.event_name != 'workflow_dispatch' || inputs.action == 'publish_and_reply' || inputs.action == 'refill_and_publish') }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
