@@ -26,3 +26,6 @@
 {"event": "published", "post_id": "m_psy_01_blinking_lie", "type": "reel", "ig_media_id": "18126369257096622", "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_01_blinking_lie.mp4", "at": "2026-12-31T09:03:46+05:30"}
 {"event": "first_comment_posted", "post_id": "m_psy_01_blinking_lie", "ig_media_id": "18126369257096622", "comment_id": "18479256781187064", "at": "2026-12-31T09:03:49+05:30"}
 {"event": "story_published", "post_id": "m_psy_01_blinking_lie", "story_media_id": "17959142493348165", "at": "2026-12-31T09:03:56+05:30"}
+{"event": "published", "post_id": "m_psy_02_crossed_arms", "type": "reel", "ig_media_id": "18134602219854862", "media_url": "https://github.com/karthikgowdaa17/Ig-automation/releases/download/daily-auto/m_psy_02_crossed_arms.mp4", "at": "2027-01-01T09:02:41+05:30"}
+{"event": "first_comment_posted", "post_id": "m_psy_02_crossed_arms", "ig_media_id": "18134602219854862", "comment_id": "17960201265344404", "at": "2027-01-01T09:02:44+05:30"}
+{"event": "story_published", "post_id": "m_psy_02_crossed_arms", "story_media_id": "17901700356685104", "at": "2027-01-01T09:02:57+05:30"}
